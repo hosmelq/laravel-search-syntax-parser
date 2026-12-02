@@ -9,7 +9,7 @@ composer require hosmelq/laravel-search-syntax-parser
 php artisan search-syntax-parser:install
 ```
 
-Read the [full documentation](https://hosmelq.com/docs/laravel-search-syntax-parser).
+Read the [full documentation](https://hosmelq.com/docs/laravel-search-syntax-parser/v1/introduction/).
 
 ## Development
 

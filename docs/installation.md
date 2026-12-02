@@ -4,7 +4,7 @@ description: "Install Laravel Search Syntax Parser, publish its configuration, a
 weight: 2
 ---
 
-Install the package with Composer and run its install command. Composer also installs [Search Syntax Parser](https://hosmelq.com/docs/search-syntax-parser), the core package that parses the queries.
+Install the package with Composer and run its install command. Composer also installs [Search Syntax Parser](https://hosmelq.com/docs/search-syntax-parser/v3/introduction/), the core package that parses the queries.
 
 ## Requirements
 

@@ -7,7 +7,7 @@ description: "Build Eloquent searches with hosmelq/laravel-search-syntax-parser,
 
 A search is an allowlist of typed fields. The package parses a user's query against it and adds grouped WHERE clauses to an Eloquent builder. Invalid user input throws Laravel's `ValidationException`. Mistakes in the search definition throw exceptions such as `LogicException` and `InvalidArgumentException`, and are fixed in code.
 
-Read the [full documentation](https://hosmelq.com/docs/laravel-search-syntax-parser) for behavior this skill leaves out. The query language comes from the [core package](https://hosmelq.com/docs/search-syntax-parser).
+Read the [full documentation](https://hosmelq.com/docs/laravel-search-syntax-parser/v1/introduction/) for behavior this skill leaves out. The query language comes from the [core package](https://hosmelq.com/docs/search-syntax-parser/v3/introduction/).
 
 ## Workflow
 

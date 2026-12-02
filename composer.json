@@ -20,9 +20,9 @@
             "email": "hosmelq@gmail.com"
         }
     ],
-    "homepage": "https://hosmelq.com/docs/laravel-search-syntax-parser",
+    "homepage": "https://hosmelq.com/docs/laravel-search-syntax-parser/v1/introduction/",
     "support": {
-        "docs": "https://hosmelq.com/docs/laravel-search-syntax-parser"
+        "docs": "https://hosmelq.com/docs/laravel-search-syntax-parser/v1/introduction/"
     },
     "require": {
         "php": "^8.4",
